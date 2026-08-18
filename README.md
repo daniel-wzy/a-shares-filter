@@ -10,7 +10,7 @@ A daily signal scanner for Chinese A-share stocks based on technical indicators.
 
 - 管理自选股（添加 / 删除，自动验证代码）
 - 每日扫描信号：**买入** / **卖出**
-- 基于三大指标：LDZN · MABS · BS
+- 基于三大指标： KDJ DEADCROSS · BULLISH DIVERGENCE  · ZIG
 - 信号逻辑：2个及以上买入指标触发 → 买入；2个及以上卖出指标触发 → 卖出
 - 显示最后扫描时间
 
