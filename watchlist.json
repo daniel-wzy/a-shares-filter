@@ -1,0 +1,10 @@
+{
+  "stocks": [
+    {"code": "688090", "yf_symbol": "688090.SS"},
+    {"code": "688107", "yf_symbol": "688107.SS"},
+    {"code": "301269", "yf_symbol": "301269.SZ"},
+    {"code": "605168", "yf_symbol": "605168.SS"},
+    {"code": "688002", "yf_symbol": "688002.SS"},
+    {"code": "300301", "yf_symbol": "300301.SZ"}
+  ]
+}
